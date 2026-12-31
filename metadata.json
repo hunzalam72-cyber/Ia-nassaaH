@@ -1,0 +1,6 @@
+{
+  "name": "HASSAN AI",
+  "description": "One Platform. Unlimited Possibilities. An all-in-one full-stack AI assistant platform for chat, writing, coding, translation, study, business, media scripting, and productivity.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

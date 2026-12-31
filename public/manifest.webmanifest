@@ -1,0 +1,65 @@
+{
+  "id": "/",
+  "name": "HASSAN AI — Assistant, Camera & Marketplace",
+  "short_name": "HASSAN AI",
+  "description": "All-in-one bilingual AI assistant, study studio, in-app snap camera, games arcade, social growth services, and peer-to-peer marketplace.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#060918",
+  "theme_color": "#4F46E5",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["productivity", "education", "shopping", "utilities"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "AI Chat",
+      "short_name": "Chat",
+      "description": "Ask HASSAN AI anything in English or Urdu",
+      "url": "/?tool=chat",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Camera Studio",
+      "short_name": "Camera",
+      "description": "Open in-app camera with lenses & stickers",
+      "url": "/?tool=camera-studio",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Marketplace",
+      "short_name": "Market",
+      "description": "Buy and sell items with COD, JazzCash & Easypaisa",
+      "url": "/?tool=marketplace",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Study Studio",
+      "short_name": "Study",
+      "description": "Generate MCQs, notes & PDF study papers",
+      "url": "/?tool=study",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
